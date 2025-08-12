@@ -1,0 +1,9 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">EduTrack</string>
+
+    <!-- Navigation Drawer Header -->
+    <string name="nav_header_title">Welcome to EduTrack</string>
+    <string name="nav_header_subtitle">edutrack@example.com</string>
+    <string name="nav_header_desc">Navigation drawer header</string>
+</resources>
